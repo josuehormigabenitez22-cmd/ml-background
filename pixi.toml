@@ -1,0 +1,35 @@
+[workspace]
+name = "ml-background"
+version = "0.1.0"
+description = "Ejercicios de fundamentos de Machine Learning: de gradient descent a transformers."
+authors = ["Josue Hormiga <262996177+josuehormigabenitez22-cmd@users.noreply.github.com>"]
+channels = ["conda-forge"]
+platforms = ["win-64", "linux-64", "osx-arm64"]
+
+[dependencies]
+python = "3.12.*"
+# 01-03: foundations, linear models, backpropagation y MLPs desde cero
+numpy = ">=2.0"
+# 05: training diagnostics y visualización en general
+matplotlib = ">=3.8"
+tqdm = ">=4.66"
+# Notebooks
+jupyterlab = ">=4.2"
+ipykernel = ">=6.29"
+# Tests y estilo
+pytest = ">=8.0"
+ruff = ">=0.6"
+
+[pypi-dependencies]
+# 04-07: PyTorch, normalization, training loop, NLP y transformers.
+# Se instala desde PyPI porque las wheels oficiales son las más fiables en Windows (CPU).
+torch = ">=2.5"
+# 05: Handwritten Digit Classifier (dataset MNIST)
+torchvision = ">=0.20"
+
+[tasks]
+lab = "jupyter lab"
+test = "pytest"
+lint = "ruff check ."
+format = "ruff format ."
+check-torch = "python -c \"import torch; print('torch', torch.__version__, '| CUDA:', torch.cuda.is_available())\""

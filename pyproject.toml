@@ -1,0 +1,41 @@
+[project]
+name = "ml-background"
+version = "0.1.0"
+description = "Ejercicios de fundamentos de Machine Learning: de gradient descent a transformers."
+readme = "README.md"
+license = "Apache-2.0"
+authors = [{ name = "Josue Hormiga" }]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.0",
+    "matplotlib>=3.8",
+    "tqdm>=4.66",
+    "torch>=2.5",
+    "torchvision>=0.20",
+]
+
+[dependency-groups]
+dev = [
+    "jupyterlab>=4.2",
+    "ipykernel>=6.29",
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+extend-exclude = [".pixi"]
+
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle
+    "F",   # pyflakes
+    "I",   # isort
+    "UP",  # pyupgrade
+    "B",   # bugbear
+    "NPY", # reglas de NumPy
+]
+
+[tool.pytest.ini_options]
+addopts = "-ra -q"
