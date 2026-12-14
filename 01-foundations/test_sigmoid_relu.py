@@ -1,5 +1,4 @@
 import numpy as np
-
 from sigmoid_relu import Solution
 
 

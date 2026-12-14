@@ -80,15 +80,16 @@ Further reading
   "ReLU vs Sigmoid" at 17:03)
 - https://en.wikipedia.org/wiki/Sigmoid_function
 """
+
 import numpy as np
 from numpy.typing import NDArray
 
+
 class Solution:
-    
     def sigmoid(self, z: NDArray[np.float64]) -> NDArray[np.float64]:
         formula = 1 / (1 + np.exp(-z))
         return np.round(formula, 5)
 
     def relu(self, z: NDArray[np.float64]) -> NDArray[np.float64]:
-        formula = np.maximum(0, z) 
+        formula = np.maximum(0, z)
         return formula

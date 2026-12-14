@@ -89,10 +89,11 @@ Further reading
 - https://en.wikipedia.org/wiki/Gradient_descent
 """
 
+
 class Solution:
     def get_minimizer(self, iterations: int, learning_rate: float, init: int) -> float:
         x = init
-        for _ in range(iterations): # El _ significa que la variable no importa
+        for _ in range(iterations):  # El _ significa que la variable no importa
             f_prima = 2 * x
             x -= learning_rate * f_prima
         return round(x, 5)
