@@ -36,7 +36,7 @@ Each problem has a solution file and a test file inside its topic folder:
 - [x] Gradient Descent
 - [x] Sigmoid and ReLU
 - [x] Softmax
-- [ ] Cross Entropy Loss
+- [x] Cross Entropy Loss
 
 ### 02 · Linear Models
 - [ ] Linear Regression Forward
