@@ -40,7 +40,7 @@ Each problem has a solution file and a test file inside its topic folder:
 
 ### 02 · Linear Models
 - [x] Linear Regression Forward
-- [ ] Linear Regression Training
+- [x] Linear Regression Training
 - [ ] Single Neuron
 
 ### 03 · Backpropagation and MLPs
