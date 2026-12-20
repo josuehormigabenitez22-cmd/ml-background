@@ -39,7 +39,7 @@ Each problem has a solution file and a test file inside its topic folder:
 - [x] Cross Entropy Loss
 
 ### 02 · Linear Models
-- [ ] Linear Regression Forward
+- [x] Linear Regression Forward
 - [ ] Linear Regression Training
 - [ ] Single Neuron
 
